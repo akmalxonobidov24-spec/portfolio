@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akmalxon Obidov | Arxitektor-muhandis</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Asosiy menyu">
+      <a class="wordmark" href="#hero" aria-label="Akmalxon Obidov — bosh sahifa">AO<span aria-hidden="true">.</span></a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"></span> Menyu
+      </button>
+      <ul id="nav-links">
+        <li><a href="#hero">Bosh sahifa</a></li>
+        <li><a href="#men-haqimda">Men haqimda</a></li>
+        <li><a href="#loyihalar">Loyihalar</a></li>
+        <li><a href="#boglanish">Bog‘lanish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Qurilish loyihalash · Portfolio</p>
+        <h1 id="hero-title">Akmalxon <span>Obidov</span></h1>
+        <p class="role">Arxitektor-muhandis · AR, KJ, KM</p>
+        <a class="button" href="#boglanish">Bog‘lanish <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="disciplines">
+        <p class="eyebrow">Loyiha bo‘limlari</p>
+        <dl>
+          <div><dt>AR</dt><dd>Arxitektura</dd></div>
+          <div><dt>KJ</dt><dd>Temir-beton konstruksiyalari</dd></div>
+          <div><dt>KM</dt><dd>Metall konstruksiyalari</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="men-haqimda" aria-labelledby="about-title">
+      <h2 id="about-title">Men haqimda</h2>
+      <p>Men Akmalxon Obidovman, arxitektor-muhandisman. Bino rejalari va ishchi chizmalar bilan shug‘ullanaman. Qurilish loyihalarining arxitektura (AR), temir-beton konstruksiyalari (KJ) va metall konstruksiyalari (KM) bo‘limlari bo‘yicha ishlayman.</p>
+    </section>
+
+    <section id="loyihalar" aria-labelledby="projects-title">
+      <h2 id="projects-title">Loyihalar</h2>
+      <p>Arxitektura, interyer va landshaft bo‘yicha loyihalarim.</p>
+      <div class="project-grid">
+        <article>
+          <p class="project-code" aria-hidden="true">01</p>
+          <h3>Ikki qavatli shifoxona</h3>
+          <p>Pandus va qulay kirish, operatsiya hamda rentgen xonalarini rejalash.</p>
+        </article>
+        <article>
+          <p class="project-code" aria-hidden="true">02</p>
+          <h3>Santexnika shovrumi</h3>
+          <p>Mavjud mebellarni saqlagan holda kulrang ohanglar va grellato shift bilan interyer yechimi.</p>
+        </article>
+        <article>
+          <p class="project-code" aria-hidden="true">03</p>
+          <h3>Fabrika landshafti</h3>
+          <p>Hududni ko‘kalamzorlashtirish, yo‘l chiziqlari, darvoza va hovuzni joylashtirish.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="boglanish" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Bog‘lanish</h2>
+        <ul>
+          <li><a class="button" href="https://t.me/Akmalxon_Obidov">Telegram’da yozish <span aria-hidden="true">↗</span></a></li>
+          <li><a class="button" href="https://github.com/akmalxonobidov24-spec">GitHub profilim <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <form id="contact-form" aria-describedby="contact-note" hidden>
+        <p id="contact-note">Bu sinov formasi. Xabar serverga yuborilmaydi.</p>
+        <label for="contact-name">Ismingiz</label>
+        <input id="contact-name" autocomplete="name" maxlength="100" required>
+        <label for="contact-email">Email</label>
+        <input id="contact-email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="contact-message">Xabar</label>
+        <textarea id="contact-message" rows="4" maxlength="2000" required></textarea>
+        <button class="button" type="submit">Yuborish</button>
+        <p id="contact-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Akmalxon Obidov. Barcha huquqlar himoya qilingan.</p>
+  </footer>
+</body>
+</html>
